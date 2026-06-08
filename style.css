@@ -1,0 +1,35 @@
+.cit-advert {
+    position: relative;
+    width: 400px;
+    height: 400px;
+    background-color: #990000;
+    background-image: url('https://images.unsplash.com/photo-1518770660439-4636190af475?w=400'); 
+    background-size: cover;
+    color: white;
+    font-family: sans-serif;
+    padding: 20px;
+}
+
+
+.moving-badge {
+    position: absolute;
+    width: 100px;
+    height: 50px;
+    background-color: #DDD1A3; 
+    color: #990000;
+    font-weight: bold;
+    text-align: center;
+    line-height: 50px;
+    
+   
+    animation-name: advertise;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+
+
+@keyframes advertise {
+    0%   { left: 10%;  top: 30%; }
+    50%  { left: 60%;  top: 70%; }
+    100% { left: 10%;  top: 30%; }
+}
